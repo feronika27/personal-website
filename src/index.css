@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer base {
+  :root {
+    --navy-900: #0a1a3a;
+    --navy-800: #0f2847;
+    --navy-700: #1a3a52;
+  }
+
+  html, body, #root { height: 100%; }
+
+  body {
+    @apply antialiased;
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0a1a3a 0%, #0f2847 50%, #1a3a52 100%);
+    color: #e0e7ff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-4xl mx-auto px-6 py-10;
+  }
+
+  .card {
+    @apply rounded-xl border backdrop-blur-sm transition-all duration-300 shadow-lg;
+    background: linear-gradient(135deg, rgba(15, 40, 71, 0.4) 0%, rgba(26, 58, 82, 0.3) 100%);
+    border-color: rgba(96, 165, 250, 0.2);
+    padding: 1.5rem;
+  }
+
+  .card:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, rgba(15, 40, 71, 0.6) 0%, rgba(26, 58, 82, 0.5) 100%);
+    border-color: rgba(96, 165, 250, 0.5);
+    box-shadow: 0 10px 30px rgba(96, 165, 250, 0.2);
+  }
+
+  .muted {
+    @apply text-slate-300;
+  }
+
+  .badge {
+    @apply inline-block px-3 py-1 rounded-full text-xs font-semibold transition-all duration-200;
+    background: linear-gradient(135deg, rgba(53, 121, 200, 0.3), rgba(96, 165, 250, 0.3));
+    border: 1px solid rgba(96, 165, 250, 0.4);
+    color: #60a5fa;
+  }
+
+  .badge:hover {
+    background: linear-gradient(135deg, rgba(53, 121, 200, 0.5), rgba(96, 165, 250, 0.5));
+    border-color: rgba(96, 165, 250, 0.8);
+  }
+
+  .btn {
+    @apply px-4 py-2 rounded-lg font-semibold transition-all duration-300 border cursor-pointer;
+    background: linear-gradient(135deg, #2563a0, #3b82f6);
+    color: white;
+    border-color: rgba(96, 165, 250, 0.3);
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #3b82f6, #60a5fa);
+    border-color: rgba(96, 165, 250, 0.8);
+    box-shadow: 0 8px 20px rgba(96, 165, 250, 0.3);
+  }
+
+  .link-nav {
+    @apply text-slate-300 transition-all duration-200 relative;
+  }
+
+  .link-nav:hover {
+    @apply text-blue-400;
+  }
+
+  .link-nav::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-0 h-0.5 bg-blue-400 transition-all duration-300;
+  }
+
+  .link-nav:hover::after {
+    @apply w-full;
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #60a5fa 0%, #93c5fd 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+
+

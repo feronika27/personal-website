@@ -1,0 +1,51 @@
+{
+  "profile": {
+    "name": "Solidea Feronika Gabriela Rumopa",
+    "title": "Frontend Developer | React & Vite Enthusiast",
+    "summary": "Seorang developer frontend yang passionate dalam menciptakan UI interaktif dan responsif. Mahir dalam React, Vite, dan Tailwind CSS dengan pengalaman membangun web applications modern.",
+    "location": "Indonesia",
+    "avatar": "solidearumopa.jpg"
+  },
+  "about": {
+    "text": "Saya memiliki pengalaman dalam mengembangkan aplikasi web menggunakan React dan Vite dengan styling Tailwind CSS. Fokus saya adalah pada user experience dan performa aplikasi. Saya senang belajar teknologi baru dan terus mengikuti perkembangan frontend development."
+  },
+  "experience": [
+    {
+      "id": 1,
+      "role": "Frontend Developer",
+      "company": "PT Teknologi Indonesia",
+      "start": "2023-01",
+      "end": "Sekarang",
+      "description": "Mengembangkan UI/UX untuk dashboard admin dengan React, Vite, dan Tailwind. Optimasi performa dan aksesibilitas website."
+    },
+    {
+      "id": 2,
+      "role": "Junior Web Developer",
+      "company": "Startup Digital",
+      "start": "2021-06",
+      "end": "2022-12",
+      "description": "Membangun landing page responsif dan integrasi API untuk aplikasi e-commerce."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Personal Portfolio",
+      "description": "Website CV responsif dengan tema navy blue, animasi smooth, dan integrasi JSON Server untuk data dinamis."
+    },
+    {
+      "id": 2,
+      "title": "Dashboard Admin",
+      "description": "Aplikasi dashboard interaktif untuk monitoring data bisnis real-time dengan charts dan analytics."
+    },
+    {
+      "id": 3,
+      "title": "E-Commerce Platform",
+      "description": "Platform belanja online dengan fitur product listing, cart, dan checkout yang user-friendly."
+    }
+  ],
+  "contact": {
+    "email": "rumopasolidea@gmail.com",
+    "phone": "087851036817"
+  }
+}
